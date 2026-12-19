@@ -1,0 +1,9 @@
+OK   users: 18 rows vs 18 rows
+OK   articles: 3 rows vs 3 rows
+OK   tags: 6 rows vs 6 rows
+OK   article_tags: 0 rows vs 0 rows
+OK   favorites: 1 rows vs 1 rows
+OK   followers: 1 rows vs 1 rows
+OK   comments: 0 rows vs 0 rows
+OK   sessions per user: 18 rows vs 18 rows
+database state matches

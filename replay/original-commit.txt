@@ -1,0 +1,2 @@
+realworld-django-ninja 33b88f12b9d1b67bf26c330d5d293478fc97d797
+realworld (spec + Hurl suite) 4248dbe042138a357578c15a655a38c12abba353
